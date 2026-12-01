@@ -1,12 +1,12 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Git Command Practice
+# Git 명령 실습
 
 **Git 명령어를 직접 사용하며 역할과 작업 흐름을 정리한 실습 저장소입니다.**
 
 명령어별 기록을 아래에서 바로 찾아볼 수 있습니다.
+
+[상세 실습 기록](#original-readme-preserved)
 
 ## 실습 목차
 
